@@ -10,8 +10,8 @@
         <p>
             Deze service werkt op twee manieren:
         <ul>
-            <li>Gekoppeld met een servicebus, waarbij berichten door de 
-            servicebus automatisch aan de BRMO service worden aangeboden;</li>
+            <li>Automatische processen halen berichten op bij de centrale
+            voorzieningen;</li>
             <li>Handmatig kan een bestand worden geupload via deze website.</li>
         </ul>
             In beide gevallen wordt het bestand als laadproces in een lijst 

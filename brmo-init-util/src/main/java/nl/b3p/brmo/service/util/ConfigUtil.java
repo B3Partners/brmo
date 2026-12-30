@@ -30,18 +30,10 @@ public class ConfigUtil implements Servlet {
   private static DataSource datasourceRsgbBag = null;
   private static DataSource datasourceRsgbBgt = null;
 
-  public static Long MAX_UPLOAD_SIZE;
   public static String TEMP_FOLDER;
 
   @Override
   public void init(ServletConfig config) throws ServletException {
-    String tempSize = config.getInitParameter("max_upload_size");
-    if (tempSize != null && !tempSize.isEmpty()) {
-      MAX_UPLOAD_SIZE = Long.parseLong(tempSize) * 1024 * 1024;
-    } else {
-      MAX_UPLOAD_SIZE = 10000L * 1024 * 1024;
-    }
-
     String tempFolder = config.getInitParameter("temp_folder");
     if (tempFolder != null && !tempFolder.isEmpty()) {
       TEMP_FOLDER = tempFolder;
