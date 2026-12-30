@@ -93,18 +93,9 @@
         <servlet-name>StripesDispatcher</servlet-name>
         <url-pattern>*.wait</url-pattern>
     </servlet-mapping>
-    <servlet-mapping>
-        <servlet-name>StripesDispatcher</servlet-name>
-        <url-pattern>/post/*</url-pattern>
-    </servlet-mapping>
     <servlet>
         <servlet-name>ConfigUtil</servlet-name>
         <servlet-class>nl.b3p.brmo.service.util.ConfigUtil</servlet-class>
-        <init-param>
-            <description>maximaal toegestane bericht grootte in MiB, default 10000</description>
-            <param-name>max_upload_size</param-name>
-            <param-value>10000</param-value>
-        </init-param>
         <init-param>
             <description>directory voor tijdelijke bestanden (met mogelijk persoonsgegevens)</description>
             <param-name>temp_folder</param-name>
@@ -159,12 +150,6 @@
             <url-pattern>/images/*</url-pattern>
             <url-pattern>/scripts/*</url-pattern>
             <url-pattern>/extjs/*</url-pattern>
-        </web-resource-collection>
-    </security-constraint>
-    <security-constraint>
-        <web-resource-collection>
-            <web-resource-name>basisregistratie upload service endpoint</web-resource-name>
-            <url-pattern>/post/*</url-pattern>
         </web-resource-collection>
     </security-constraint>
     <security-constraint>
